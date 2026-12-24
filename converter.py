@@ -1,5 +1,5 @@
 def c_to_f(c):
-    return c * 9 / 5 - 32
+    return c * 9 / 5 + 32
 
 
 def km_to_mile(km):
